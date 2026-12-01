@@ -1,0 +1,7 @@
+Project Title: Retail Sales & Customer Performance Analysis
+Author: Ayush Satishrao Chakole
+GitHub Username: ayus2003
+Repository URL: https://github.com/ayus2003/Retail_Sales_Customer_Performance_Analysis
+SQL Script: Complete_Project/sql/retail_analysis.sql
+Final Report: Final_Report.pdf
+Presentation: Complete_Project/ppt/Project_Presentation.pptx
